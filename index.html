@@ -1,0 +1,1047 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>ɎøKÄÎ — ŪNLEÂSHËD | Military Command Profile</title>
+  <meta name="description" content="Ultra-premium military-tech operator profile: Legendary (MP) and Grandmaster V (BR). Fan-made, non-commercial showcase." />
+  <meta name="theme-color" content="#0b0f14" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="ɎøKÄÎ — ŪNLEÂSHËD | Operator Profile" />
+  <meta property="og:description" content="Military command center profile with HUD animations and QR license card." />
+  <meta property="og:type" content="website" />
+
+  <!-- Preload key assets -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <!-- Ambient background layers -->
+  <div class="bg">
+    <div class="bg-smoke"></div>
+    <div class="bg-noise"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-vignette" aria-hidden="true"></div>
+  </div>
+
+  <!-- Top HUD Nav -->
+  <header class="topbar" role="banner">
+    <div class="topbar__inner">
+      <div class="brand" aria-label="Site brand">
+        <span class="brand__sig" aria-hidden="true">⌁</span>
+        <span class="brand__name">MILITARY COMMAND</span>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="navPanel">
+          <span class="nav__toggleIcon" aria-hidden="true"></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+
+        <div class="nav__panel" id="navPanel">
+          <a href="#home" class="nav__link is-active">Home</a>
+          <a href="#player" class="nav__link">Player</a>
+          <a href="#career" class="nav__link">Career</a>
+          <a href="#weapons" class="nav__link">Weapons</a>
+          <a href="#achievements" class="nav__link">Achievements</a>
+          <a href="#gallery" class="nav__link">Gallery</a>
+          <a href="#license" class="nav__link">License</a>
+          <a href="#timeline" class="nav__link">Timeline</a>
+          <a href="#contact" class="nav__link">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page wrapper for smooth transitions -->
+  <main id="home" class="page" role="main" tabindex="-1">
+    <!-- HERO -->
+    <section class="hero" aria-label="Hero section">
+      <div class="hero__scan" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__left">
+          <div class="hud-pill">
+            <span class="hud-pill__dot" aria-hidden="true"></span>
+            <span class="hud-pill__text">SECURE OPERATOR DATABASE // ONLINE</span>
+          </div>
+
+          <h1 class="playerName" id="heroIgn">ɎøKÄÎ</h1>
+          <div class="playerClan" id="heroClan">ŪNLEÂSHËD</div>
+
+          <div class="hero__badges" aria-label="Rank and verification">
+            <div class="badge badge--legendary" role="img" aria-label="Legendary Multiplayer Badge">
+              <span class="badge__label">Legendary</span>
+              <span class="badge__sig" aria-hidden="true">◆</span>
+            </div>
+
+            <div class="badge badge--gm" role="img" aria-label="Grandmaster V Battle Royale Badge">
+              <span class="badge__label">Grandmaster V</span>
+              <span class="badge__sig" aria-hidden="true">⬣</span>
+            </div>
+
+            <div class="badge badge--india" role="img" aria-label="India Flag">
+              <span class="flag flag--in" aria-hidden="true"></span>
+              <span class="badge__label">India</span>
+            </div>
+
+            <div class="badge badge--verified" role="img" aria-label="Verified Player badge">
+              <span class="badge__sig" aria-hidden="true">✓</span>
+              <span class="badge__label">Verified Player</span>
+              <span class="badge__pulse" aria-hidden="true"></span>
+            </div>
+          </div>
+
+          <div class="hero__meta">
+            <div class="metaRow">
+              <span class="metaRow__k">LEVEL</span>
+              <span class="metaRow__v" id="heroLevel">396</span>
+            </div>
+            <div class="metaRow">
+              <span class="metaRow__k">UID</span>
+              <span class="metaRow__v mono" id="heroUid">6976705547278483457</span>
+            </div>
+          </div>
+
+          <div class="hero__op">
+            <div class="operatorTag">
+              <span class="operatorTag__icon" aria-hidden="true"></span>
+              <span class="operatorTag__text">OPERATOR</span>
+            </div>
+            <div class="operatorCard" id="operatorCard">
+              <div class="operatorCard__mask" aria-hidden="true">
+                <!-- Original skull-mask silhouette (procedural SVG) -->
+                <svg viewBox="0 0 420 420" class="skullSvg" role="img" aria-label="Skull-masked special forces operator">
+                  <defs>
+                    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#f6b73c" stop-opacity="1"/>
+                      <stop offset="0.55" stop-color="#ff6a2a" stop-opacity="1"/>
+                      <stop offset="1" stop-color="#3ad0ff" stop-opacity="0.75"/>
+                    </linearGradient>
+                    <filter id="glow">
+                      <feGaussianBlur stdDeviation="6" result="b"/>
+                      <feColorMatrix in="b" type="matrix"
+                        values="1 0 0 0 0
+                                0 1 0 0 0
+                                0 0 1 0 0
+                                0 0 0 .9 0" result="c"/>
+                      <feMerge>
+                        <feMergeNode in="c"/>
+                        <feMergeNode in="SourceGraphic"/>
+                      </feMerge>
+                    </filter>
+                  </defs>
+
+                  <g opacity="0.95">
+                    <path d="M210 64
+                             C132 64 86 117 86 186
+                             C86 251 120 292 150 313
+                             L150 340
+                             C150 358 163 372 180 372
+                             H240
+                             C257 372 270 358 270 340
+                             L270 313
+                             C300 292 334 251 334 186
+                             C334 117 288 64 210 64 Z"
+                          fill="#0b0f14" stroke="#2a3646" stroke-width="3"/>
+
+                    <path d="M140 170
+                             C145 135 172 112 210 112
+                             C248 112 275 135 280 170
+                             C282 192 278 215 266 232
+                             C256 248 237 256 210 256
+                             C183 256 164 248 154 232
+                             C142 215 138 192 140 170 Z"
+                          fill="#0a0d12" stroke="#ffd27b" stroke-opacity="0.55" stroke-width="2"/>
+
+                    <!-- Eye sockets -->
+                    <path d="M152 190
+                             C152 165 176 150 198 152
+                             C218 154 232 171 228 192
+                             C224 213 206 223 188 218
+                             C168 213 152 206 152 190 Z"
+                          fill="#070a0f" stroke="url(#g1)" stroke-width="2" filter="url(#glow)"/>
+                    <path d="M268 190
+                             C268 165 244 150 222 152
+                             C202 154 188 171 192 192
+                             C196 213 214 223 232 218
+                             C252 213 268 206 268 190 Z"
+                          fill="#070a0f" stroke="url(#g1)" stroke-width="2" filter="url(#glow)"/>
+
+                    <!-- Teeth glow -->
+                    <path d="M170 270
+                             C185 286 195 296 210 296
+                             C225 296 235 286 250 270
+                             C248 295 226 320 210 320
+                             C194 320 172 295 170 270 Z"
+                          fill="#0b0f14" stroke="#ff6a2a" stroke-width="2" filter="url(#glow)"/>
+
+                    <!-- Subtle crack lines -->
+                    <path d="M210 96 L210 144" stroke="#f6b73c" stroke-width="2" opacity="0.65"/>
+                    <path d="M150 132 L186 168" stroke="#f6b73c" stroke-width="2" opacity="0.35"/>
+                    <path d="M270 132 L234 168" stroke="#f6b73c" stroke-width="2" opacity="0.35"/>
+                  </g>
+                </svg>
+
+                <div class="operatorCard__sparks" aria-hidden="true"></div>
+              </div>
+
+              <div class="operatorCard__info">
+                <div class="operatorCard__title">SPECIAL FORCES</div>
+                <div class="operatorCard__sub">CYBER TACTICAL MODULE</div>
+                <div class="operatorCard__divider" aria-hidden="true"></div>
+                <div class="operatorCard__role">
+                  <span class="operatorCard__roleK">STYLE</span>
+                  <span class="operatorCard__roleV" id="heroStyle">ALL-ROUNDER</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__right">
+          <div class="statPanel" id="playerInfoCard" aria-label="Player Information Card">
+            <div class="statPanel__top">
+              <div class="statPanel__title">PLAYER INFORMATION</div>
+              <div class="statPanel__status">
+                <span class="statusDot" aria-hidden="true"></span>
+                <span>AUTHENTICATED</span>
+              </div>
+            </div>
+
+            <div class="statGrid">
+              <div class="statItem">
+                <div class="statItem__k">NAME</div>
+                <div class="statItem__v" id="cardIgn">ɎøKÄÎ</div>
+              </div>
+
+              <div class="statItem">
+                <div class="statItem__k">CLAN</div>
+                <div class="statItem__v" id="cardClan">ŪNLEÂSHËD</div>
+              </div>
+
+              <div class="statItem">
+                <div class="statItem__k">UID</div>
+                <div class="statItem__v mono" id="cardUid">6976705547278483457</div>
+              </div>
+
+              <div class="statItem">
+                <div class="statItem__k">REGION</div>
+                <div class="statItem__v" id="cardRegion">India 🇮🇳</div>
+              </div>
+
+              <div class="statItem">
+                <div class="statItem__k">LEVEL</div>
+                <div class="statItem__v" id="cardLevel">396</div>
+              </div>
+
+              <div class="statItem">
+                <div class="statItem__k">MULTIPLAYER</div>
+                <div class="statItem__v" id="cardMpRank">Legendary</div>
+              </div>
+
+              <div class="statItem">
+                <div class="statItem__k">BATTLE ROYALE</div>
+                <div class="statItem__v" id="cardBrRank">Grandmaster V</div>
+              </div>
+
+              <div class="statItem">
+                <div class="statItem__k">FAVORITE WEAPON</div>
+                <div class="statItem__v" id="cardWeapon">AK117 – Lava Remix</div>
+              </div>
+            </div>
+
+            <div class="statPanel__bottom">
+              <div class="microCopy">
+                <span class="microCopy__k">ROLE</span>
+                <span class="microCopy__v">Can adapt to any team composition • Objective & Tactical • Aggressive & Support</span>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="weaponShowcase" id="weaponsShowcase" aria-label="Weapon Showcase">
+            <div class="weaponShowcase__header">
+              <div>
+                <div class="sectionEyebrow">WEAPON SHOWCASE</div>
+                <div class="sectionTitle">ROTATING ENERGY ARMORY</div>
+              </div>
+              <div class="weaponShowcase__hint" aria-hidden="true">Rotate • Inspect • Activate</div>
+            </div>
+
+            <div class="weaponShowcase__deck">
+              <!-- Rotating 3D-ish card -->
+              <div class="weapon3d" id="weapon3d" tabindex="0" role="group" aria-label="Rotating weapon card">
+                <div class="weapon3d__inner">
+                  <article class="weaponFace weaponFace--front">
+                    <div class="weaponFace__top">
+                      <div class="rarityTag">
+                        <span class="rarityTag__shine" aria-hidden="true"></span>
+                        <span class="rarityTag__text">Legendary Skin</span>
+                      </div>
+                      <div class="weaponSig mono">AK117</div>
+                    </div>
+
+                    <h3 class="weaponTitle">AK117 – Lava Remix</h3>
+                    <p class="weaponDesc">
+                      Assault Rifle • Legendary • Precision tuned with volcanic energy conduits.
+                    </p>
+
+                    <div class="weaponArt" aria-hidden="true">
+                      <!-- Original weapon silhouette (simple SVG + animated glow) -->
+                      <svg viewBox="0 0 720 260" class="weaponSvg">
+                        <defs>
+                          <linearGradient id="lava" x1="0" y1="0" x2="1" y2="0">
+                            <stop offset="0" stop-color="#ff3d2e"/>
+                            <stop offset="0.5" stop-color="#ff8a2a"/>
+                            <stop offset="1" stop-color="#ffd27b"/>
+                          </linearGradient>
+                          <filter id="lavaGlow">
+                            <feGaussianBlur stdDeviation="6" result="b"/>
+                            <feMerge>
+                              <feMergeNode in="b"/>
+                              <feMergeNode in="SourceGraphic"/>
+                            </feMerge>
+                          </filter>
+                        </defs>
+
+                        <path d="M90 165
+                                 L240 165
+                                 C260 165 270 154 282 140
+                                 L308 110
+                                 C320 95 332 90 355 90
+                                 L520 90
+                                 C540 90 552 98 560 110
+                                 L604 175
+                                 C610 184 606 200 592 200
+                                 L510 200
+                                 C496 200 485 192 478 182
+                                 L455 150
+                                 C447 139 435 130 421 130
+                                 L310 130
+                                 C292 130 281 138 270 150
+                                 L252 170
+                                 C240 184 228 190 210 190
+                                 L90 190 Z"
+                              fill="#0b0f14" stroke="#2a3646" stroke-width="4"/>
+
+                        <path d="M310 120
+                                 C335 120 355 120 402 120
+                                 C420 120 435 135 442 145
+                                 L456 165
+                                 L318 165
+                                 Z"
+                              fill="url(#lava)" opacity="0.9" filter="url(#lavaGlow)"/>
+
+                        <path d="M230 115
+                                 L318 115
+                                 L318 145
+                                 L250 145
+                                 C236 145 228 136 228 124
+                                 Z"
+                              fill="#ff6a2a" opacity="0.65" filter="url(#lavaGlow)"/>
+
+                        <!-- Mag / barrel highlights -->
+                        <rect x="560" y="96" width="56" height="18" rx="8" fill="#3ad0ff" opacity="0.75" filter="url(#lavaGlow)"/>
+                        <rect x="585" y="130" width="40" height="10" rx="5" fill="url(#lava)" opacity="0.85" filter="url(#lavaGlow)"/>
+
+                        <!-- Lava particle trails -->
+                        <g opacity="0.95" filter="url(#lavaGlow)">
+                          <circle cx="470" cy="120" r="3" fill="#ffd27b">
+                            <animate attributeName="cy" values="120;105;120" dur="1.6s" repeatCount="indefinite"/>
+                          </circle>
+                          <circle cx="498" cy="145" r="3" fill="#ff8a2a">
+                            <animate attributeName="cy" values="145;130;145" dur="1.2s" repeatCount="indefinite"/>
+                          </circle>
+                          <circle cx="520" cy="165" r="3" fill="#ff3d2e">
+                            <animate attributeName="cy" values="165;150;165" dur="1.4s" repeatCount="indefinite"/>
+                          </circle>
+                        </g>
+                      </svg>
+
+                      <div class="weaponEnergy" aria-hidden="true"></div>
+                      <div class="weaponParticles" aria-hidden="true"></div>
+                    </div>
+
+                    <div class="weaponSpecs">
+                      <div class="spec">
+                        <span class="spec__k">WEAPON TYPE</span>
+                        <span class="spec__v">Assault Rifle</span>
+                      </div>
+                      <div class="spec">
+                        <span class="spec__k">RARITY</span>
+                        <span class="spec__v">Legendary</span>
+                      </div>
+                      <div class="spec">
+                        <span class="spec__k">MODULE</span>
+                        <span class="spec__v">Lava Remix Conduit</span>
+                      </div>
+                    </div>
+                  </article>
+
+                  <article class="weaponFace weaponFace--back" aria-hidden="true">
+                    <div class="weaponFace__top">
+                      <div class="rarityTag rarityTag--alt">
+                        <span class="rarityTag__shine" aria-hidden="true"></span>
+                        <span class="rarityTag__text">ENERGY MATRIX</span>
+                      </div>
+                      <div class="weaponSig mono">ACTIVE</div>
+                    </div>
+                    <h3 class="weaponTitle">LAVA CONDUIT</h3>
+                    <p class="weaponDesc">Animated thermal bloom and stabilized recoil micro-control.</p>
+
+                    <div class="matrix">
+                      <div class="matrix__row"><span>STABILITY</span><span class="bar"><i style="--w:88%"></i></span></div>
+                      <div class="matrix__row"><span>HEAT FLOW</span><span class="bar"><i style="--w:93%"></i></span></div>
+                      <div class="matrix__row"><span>TARGET LOCK</span><span class="bar"><i style="--w:85%"></i></span></div>
+                      <div class="matrix__row"><span>MOBILITY</span><span class="bar"><i style="--w:80%"></i></span></div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+
+              <div class="weaponShowcase__controls">
+                <button class="btn btn--ghost" type="button" id="weaponPrev" aria-label="Previous weapon">
+                  ←
+                </button>
+                <button class="btn btn--glow" type="button" id="weaponNext" aria-label="Next weapon">
+                  Next
+                </button>
+                <button class="btn btn--ghost" type="button" id="weaponFlip" aria-label="Flip weapon card">
+                  Flip
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scrollCue" aria-hidden="true">
+        <span class="scrollCue__dot"></span>
+        <span class="scrollCue__text">Scroll for dossier</span>
+      </div>
+    </section>
+
+    <!-- PLAYER -->
+    <section class="section" id="player" aria-label="Player section">
+      <div class="container">
+        <div class="sectionHead">
+          <div class="sectionEyebrow">PLAYER</div>
+          <h2 class="sectionTitle">OPERATIVE DOSSIER</h2>
+          <p class="sectionSub">Glass HUD cards, animated counters, and rank panels. Clean, military-grade layout.</p>
+        </div>
+
+        <div class="twoCol">
+          <div class="glassCard">
+            <div class="glassCard__top">
+              <div class="glassCard__title">CAREER STATISTICS</div>
+              <div class="chip">Animated Counters</div>
+            </div>
+
+            <div class="counterGrid" aria-label="Career statistics counters">
+              <div class="counter">
+                <div class="counter__k">Total Kills</div>
+                <div class="counter__v mono" data-count="34572">0</div>
+              </div>
+              <div class="counter">
+                <div class="counter__k">Total Matches</div>
+                <div class="counter__v mono" data-count="2089">0</div>
+              </div>
+              <div class="counter">
+                <div class="counter__k">Battle Royale Wins</div>
+                <div class="counter__v mono" data-count="224">0</div>
+              </div>
+              <div class="counter">
+                <div class="counter__k">Level</div>
+                <div class="counter__v mono" data-count="396">0</div>
+              </div>
+            </div>
+
+            <div class="glassCard__note">
+              <span class="noteDot" aria-hidden="true"></span>
+              K/D and Accuracy are intentionally omitted by design.
+            </div>
+          </div>
+
+          <div class="glassCard glassCard--tall">
+            <div class="glassCard__top">
+              <div class="glassCard__title">RANK SIGNATURE</div>
+              <div class="chip chip--gold">Rank Cards</div>
+            </div>
+
+            <div class="rankStack">
+              <div class="rankCard rankCard--mp">
+                <div class="rankCard__top">
+                  <span class="rankCard__label">MULTIPLAYER</span>
+                  <span class="rankCard__badge">LEGENDARY</span>
+                </div>
+                <div class="rankCard__mid">
+                  <div class="rankCard__ring" aria-hidden="true"></div>
+                  <div class="rankCard__big mono">Legendary</div>
+                </div>
+                <div class="rankCard__bottom">Operator mastered all match roles and tempo.</div>
+              </div>
+
+              <div class="rankCard rankCard--br">
+                <div class="rankCard__top">
+                  <span class="rankCard__label">BATTLE ROYALE</span>
+                  <span class="rankCard__badge">GM V</span>
+                </div>
+                <div class="rankCard__mid">
+                  <div class="rankCard__ring rankCard__ring--alt" aria-hidden="true"></div>
+                  <div class="rankCard__big mono">Grandmaster V</div>
+                </div>
+                <div class="rankCard__bottom">Tactical rotations with objective-first engagements.</div>
+              </div>
+            </div>
+
+            <div class="verifiedStrip" aria-label="Verified strip">
+              <div class="verifiedStrip__left">
+                <span class="verifiedStrip__icon" aria-hidden="true">✓</span>
+                <span>Verified Operator Seal</span>
+              </div>
+              <div class="verifiedStrip__right">
+                <span class="mono">UID</span>
+                <span class="mono" id="stripUid">6976705547278483457</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CAREER -->
+    <section class="section" id="career" aria-label="Career section">
+      <div class="container">
+        <div class="sectionHead">
+          <div class="sectionEyebrow">CAREER</div>
+          <h2 class="sectionTitle">TACTICAL EVOLUTION</h2>
+          <p class="sectionSub">Adaptive all-rounder mastery across modes, strategies, and roles.</p>
+        </div>
+
+        <div class="threeCol">
+          <div class="featureCard">
+            <div class="featureCard__icon" aria-hidden="true">⟡</div>
+            <div class="featureCard__title">ALL-ROUNDER</div>
+            <div class="featureCard__body">
+              Master every weapon class, multiplayer mode, BR situation, and team composition.
+            </div>
+          </div>
+
+          <div class="featureCard">
+            <div class="featureCard__icon" aria-hidden="true">⌁</div>
+            <div class="featureCard__title">AGGRESSIVE</div>
+            <div class="featureCard__body">
+              Push tempo with controlled recoil and objective timing.
+            </div>
+          </div>
+
+          <div class="featureCard">
+            <div class="featureCard__icon" aria-hidden="true">⦿</div>
+            <div class="featureCard__title">TACIT SUPPORT</div>
+            <div class="featureCard__body">
+              Tactical positioning, defensive rotations, and high-value target control.
+            </div>
+          </div>
+        </div>
+
+        <div class="glassCard glassCard--wide">
+          <div class="glassCard__top">
+            <div class="glassCard__title">OPERATIONAL PROFILE</div>
+            <div class="chip chip--orange">Military-Tech HUD</div>
+          </div>
+          <div class="opGrid">
+            <div class="opGrid__item">
+              <div class="opGrid__k">PRIMARY WEAPON</div>
+              <div class="opGrid__v">AK117 – Lava Remix</div>
+            </div>
+            <div class="opGrid__item">
+              <div class="opGrid__k">DEPLOYMENT</div>
+              <div class="opGrid__v">Objective + Flex Roles</div>
+            </div>
+            <div class="opGrid__item">
+              <div class="opGrid__k">TEAM SYNC</div>
+              <div class="opGrid__v">Adapt to composition</div>
+            </div>
+            <div class="opGrid__item">
+              <div class="opGrid__k">PLAYSTYLE</div>
+              <div class="opGrid__v">ALL-ROUNDER</div>
+            </div>
+          </div>
+
+          <div class="meterRow" aria-label="Skill meters">
+            <div class="meter">
+              <div class="meter__k">Recoil Control</div>
+              <div class="meter__bar"><i style="--w:92%"></i></div>
+            </div>
+            <div class="meter">
+              <div class="meter__k">Tactical Awareness</div>
+              <div class="meter__bar"><i style="--w:89%"></i></div>
+            </div>
+            <div class="meter">
+              <div class="meter__k">Objective Tempo</div>
+              <div class="meter__bar"><i style="--w:86%"></i></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- WEAPONS -->
+    <section class="section" id="weapons" aria-label="Weapons section">
+      <div class="container">
+        <div class="sectionHead">
+          <div class="sectionEyebrow">WEAPONS</div>
+          <h2 class="sectionTitle">ARMORY INDEX</h2>
+          <p class="sectionSub">Rotating showcase with animated legendary energy effects.</p>
+        </div>
+
+        <div class="weaponGrid">
+          <div class="miniWeaponCard">
+            <div class="miniWeaponCard__top">
+              <div class="miniWeaponCard__rarity">Legendary</div>
+              <div class="miniWeaponCard__type">Assault Rifle</div>
+            </div>
+            <div class="miniWeaponCard__name">AK117 – Lava Remix</div>
+            <div class="miniWeaponCard__glow" aria-hidden="true"></div>
+            <div class="miniWeaponCard__meta mono">LAVA CONDUIT // ACTIVE</div>
+            <div class="miniWeaponCard__footer">
+              <span class="miniWeaponCard__spark" aria-hidden="true"></span>
+              <span>Energy particles enabled</span>
+            </div>
+          </div>
+
+          <div class="miniWeaponCard miniWeaponCard--alt">
+            <div class="miniWeaponCard__top">
+              <div class="miniWeaponCard__rarity">Special Module</div>
+              <div class="miniWeaponCard__type">Cyber Tactical</div>
+            </div>
+            <div class="miniWeaponCard__name">Recoil Stabilizer Mesh</div>
+            <div class="miniWeaponCard__glow miniWeaponCard__glow--alt" aria-hidden="true"></div>
+            <div class="miniWeaponCard__meta mono">SYNTH-LOCK // STEADY</div>
+            <div class="miniWeaponCard__footer">
+              <span class="miniWeaponCard__spark" aria-hidden="true"></span>
+              <span>Micro-control tuning</span>
+            </div>
+          </div>
+
+          <div class="miniWeaponCard miniWeaponCard--alt2">
+            <div class="miniWeaponCard__top">
+              <div class="miniWeaponCard__rarity">Utility</div>
+              <div class="miniWeaponCard__type">Objective</div>
+            </div>
+            <div class="miniWeaponCard__name">Thermal Bloom Controller</div>
+            <div class="miniWeaponCard__glow miniWeaponCard__glow--alt2" aria-hidden="true"></div>
+            <div class="miniWeaponCard__meta mono">HEAT FLOW // TARGETED</div>
+            <div class="miniWeaponCard__footer">
+              <span class="miniWeaponCard__spark" aria-hidden="true"></span>
+              <span>Visibility management</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="section" id="achievements" aria-label="Achievements section">
+      <div class="container">
+        <div class="sectionHead">
+          <div class="sectionEyebrow">ACHIEVEMENTS</div>
+          <h2 class="sectionTitle">OPERATIONAL MILESTONES</h2>
+          <p class="sectionSub">Large animated achievement cards—military dossier style.</p>
+        </div>
+
+        <div class="achievementGrid">
+          <div class="achCard">
+            <div class="achCard__top">
+              <div class="achCard__tag">LEGENDARY MULTIPLAYER</div>
+              <div class="achCard__badge">◆</div>
+            </div>
+            <div class="achCard__title">Grand Master Entry</div>
+            <div class="achCard__body">All-round mastery: tempo control, objective cover, and flexible roles.</div>
+            <div class="achCard__anim" aria-hidden="true"></div>
+          </div>
+
+          <div class="achCard">
+            <div class="achCard__top">
+              <div class="achCard__tag">GRANDMASTER V BR</div>
+              <div class="achCard__badge">⬣</div>
+            </div>
+            <div class="achCard__title">Tactical Rotation Certified</div>
+            <div class="achCard__body">Sustained endgame positioning with reliable engagements.</div>
+            <div class="achCard__anim" aria-hidden="true"></div>
+          </div>
+
+          <div class="achCard">
+            <div class="achCard__top">
+              <div class="achCard__tag">LEVEL 396</div>
+              <div class="achCard__badge">⟡</div>
+            </div>
+            <div class="achCard__title">Operator Growth Index</div>
+            <div class="achCard__body">Consistency under pressure with adaptive weapon handling.</div>
+            <div class="achCard__anim" aria-hidden="true"></div>
+          </div>
+
+          <div class="achCard">
+            <div class="achCard__top">
+              <div class="achCard__tag">CLAN MEMBER</div>
+              <div class="achCard__badge">⌁</div>
+            </div>
+            <div class="achCard__title">ŪNLEÂSHËD Veteran Player</div>
+            <div class="achCard__body">Team synergy and disciplined communication.</div>
+            <div class="achCard__anim" aria-hidden="true"></div>
+          </div>
+
+          <div class="achCard achCard--weapon">
+            <div class="achCard__top">
+              <div class="achCard__tag">FAVORITE WEAPON</div>
+              <div class="achCard__badge">⇄</div>
+            </div>
+            <div class="achCard__title">AK117 – Lava Remix Obtained</div>
+            <div class="achCard__body">Legendary conduit skin with animated thermal energy.</div>
+            <div class="achCard__anim" aria-hidden="true"></div>
+          </div>
+
+          <div class="achCard achCard--timeline">
+            <div class="achCard__top">
+              <div class="achCard__tag">CERTIFICATIONS</div>
+              <div class="achCard__badge">⦿</div>
+            </div>
+            <div class="achCard__title">Multi-Mode Competency</div>
+            <div class="achCard__body">Aggressive, passive, objective, support, sniper and rush styles.</div>
+            <div class="achCard__anim" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section" id="gallery" aria-label="Gallery section">
+      <div class="container">
+        <div class="sectionHead">
+          <div class="sectionEyebrow">GALLERY</div>
+          <h2 class="sectionTitle">OPERATOR FRAMES</h2>
+          <p class="sectionSub">Legally reusable: original CSS/SVG “military tech” artwork only (no COD assets).</p>
+        </div>
+
+        <div class="galleryGrid">
+          <figure class="frameCard">
+            <div class="frameCard__visual frameCard__visual--1" aria-hidden="true"></div>
+            <figcaption class="frameCard__cap">CYBER TACTICAL OVERLAY</figcaption>
+          </figure>
+
+          <figure class="frameCard">
+            <div class="frameCard__visual frameCard__visual--2" aria-hidden="true"></div>
+            <figcaption class="frameCard__cap">RANK SIGNAL PATHS</figcaption>
+          </figure>
+
+          <figure class="frameCard">
+            <div class="frameCard__visual frameCard__visual--3" aria-hidden="true"></div>
+            <figcaption class="frameCard__cap">ENERGY CONDUIT PARTICLES</figcaption>
+          </figure>
+
+          <figure class="frameCard">
+            <div class="frameCard__visual frameCard__visual--4" aria-hidden="true"></div>
+            <figcaption class="frameCard__cap">MIL-SPEC GLASS HUD</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- LICENSE -->
+    <section class="section" id="license" aria-label="License section">
+      <div class="container">
+        <div class="sectionHead">
+          <div class="sectionEyebrow">LICENSE</div>
+          <h2 class="sectionTitle">DIGITAL IDENTIFICATION CARD</h2>
+          <p class="sectionSub">Futuristic military ID with verified seal, issue details, and a real QR code.</p>
+        </div>
+
+        <div class="licenseWrap">
+          <div class="idCard" id="idCard">
+            <div class="idCard__metal" aria-hidden="true"></div>
+
+            <div class="idCard__top">
+              <div class="idCard__badgeRow">
+                <div class="idSeal" aria-hidden="true">
+                  <span class="idSeal__ring"></span>
+                  <span class="idSeal__text">VERIFIED</span>
+                </div>
+                <div class="idOrg">
+                  <div class="idOrg__k">SECURE UNIT</div>
+                  <div class="idOrg__v">SPECIAL FORCES / CYBER TACTICAL</div>
+                </div>
+              </div>
+
+              <div class="idHolo" aria-hidden="true"></div>
+            </div>
+
+            <div class="idCard__body">
+              <div class="idPhoto" role="img" aria-label="Operator photo placeholder">
+                <!-- Original “photo” placeholder: silhouette + glow -->
+                <svg viewBox="0 0 240 240" class="idPhoto__svg" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="pgrad" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#f6b73c"/>
+                      <stop offset="0.5" stop-color="#ff6a2a"/>
+                      <stop offset="1" stop-color="#3ad0ff"/>
+                    </linearGradient>
+                    <filter id="pGlow">
+                      <feGaussianBlur stdDeviation="7" result="b"/>
+                      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                    </filter>
+                  </defs>
+                  <rect x="0" y="0" width="240" height="240" rx="26" fill="#0b0f14" stroke="#2a3646" stroke-width="2"/>
+                  <path d="M120 40
+                           C75 40 52 73 52 115
+                           C52 150 68 173 92 186
+                           L92 205
+                           C92 214 99 221 108 221
+                           H132
+                           C141 221 148 214 148 205
+                           L148 186
+                           C172 173 188 150 188 115
+                           C188 73 165 40 120 40 Z"
+                        fill="#0a0d12" stroke="url(#pgrad)" stroke-width="3" filter="url(#pGlow)"/>
+                  <circle cx="92" cy="120" r="10" fill="#0b0f14" stroke="url(#pgrad)" stroke-width="2" filter="url(#pGlow)"/>
+                  <circle cx="148" cy="120" r="10" fill="#0b0f14" stroke="url(#pgrad)" stroke-width="2" filter="url(#pGlow)"/>
+                  <path d="M92 158 C104 172 136 172 148 158" stroke="#ff6a2a" stroke-width="3" fill="none" filter="url(#pGlow)"/>
+                </svg>
+              </div>
+
+              <div class="idFields">
+                <div class="field"><span class="field__k">IGN</span><span class="field__v" id="licIgn">ɎøKÄÎ</span></div>
+                <div class="field"><span class="field__k">CLAN</span><span class="field__v" id="licClan">ŪNLEÂSHËD</span></div>
+                <div class="field"><span class="field__k">UID</span><span class="field__v mono" id="licUid">6976705547278483457</span></div>
+                <div class="field"><span class="field__k">LEVEL</span><span class="field__v mono" id="licLevel">396</span></div>
+                <div class="field"><span class="field__k">REGION</span><span class="field__v" id="licRegion">India 🇮🇳</span></div>
+              </div>
+
+              <div class="idQR">
+                <div class="idQR__cap">SECURE ID QR</div>
+                <!-- QR lives in its own SVG so you can swap destination later -->
+                <div class="qrHolder" aria-label="QR code region">
+                  <svg id="qrSvg" viewBox="0 0 240 240" role="img" aria-label="QR code" class="qrSvg">
+                    <!-- JS injects real QR paths here -->
+                  </svg>
+                </div>
+                <div class="idQR__note">Scans to homepage</div>
+              </div>
+            </div>
+
+            <div class="idCard__bottom">
+              <div class="idMetaGrid">
+                <div class="field field--small"><span class="field__k">ISSUE DATE</span><span class="field__v mono" id="licIssue">2026-08-02</span></div>
+                <div class="field field--small"><span class="field__k">LICENSE NUMBER</span><span class="field__v mono" id="licNumber">SF-UNLEASHED-396-AVA</span></div>
+              </div>
+              <div class="scanLine" aria-hidden="true"></div>
+              <div class="idGlass" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div class="licenseSide">
+            <div class="glassCard">
+              <div class="glassCard__top">
+                <div class="glassCard__title">QR DESTINATION</div>
+                <div class="chip chip--gold">Editable</div>
+              </div>
+              <p class="sectionSub" style="margin-top:10px;">
+                Set the URL below. The QR is generated to match it.
+              </p>
+
+              <label class="formLabel" for="qrDestination">QR Destination URL</label>
+              <input id="qrDestination" class="input" type="url" inputmode="url"
+                     value="https://example.com/" autocomplete="off" spellcheck="false" />
+
+              <div class="rowBtns">
+                <button class="btn btn--glow" type="button" id="qrGenerate">Generate QR</button>
+                <button class="btn btn--ghost" type="button" id="qrCopy">Copy Current QR Link</button>
+              </div>
+
+              <div class="helper">
+                Tip: after deployment, replace the URL with your real homepage.
+              </div>
+            </div>
+
+            <div class="glassCard glassCard--tight">
+              <div class="glassCard__top">
+                <div class="glassCard__title">SECURITY HOLOGRAM</div>
+                <div class="chip chip--orange">Scan Animation</div>
+              </div>
+              <div class="holoPanel" aria-hidden="true">
+                <div class="holoPanel__line"></div>
+                <div class="holoPanel__grid"></div>
+                <div class="holoPanel__glint"></div>
+              </div>
+              <div class="glassCard__note">Includes animated scan line, glass effect, and metallic border.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="section" id="timeline" aria-label="Timeline section">
+      <div class="container">
+        <div class="sectionHead">
+          <div class="sectionEyebrow">TIMELINE</div>
+          <h2 class="sectionTitle">ACCOUNT MILESTONES</h2>
+          <p class="sectionSub">Scrolling animations and cinematic progress markers.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline__line" aria-hidden="true"></div>
+
+          <div class="tItem">
+            <div class="tDot" aria-hidden="true"></div>
+            <div class="tCard glassCard">
+              <div class="tCard__title">Account Created</div>
+              <div class="tCard__body">Operator entry into the secure system.</div>
+            </div>
+          </div>
+
+          <div class="tItem">
+            <div class="tDot" aria-hidden="true"></div>
+            <div class="tCard glassCard">
+              <div class="tCard__title">Joined Clan</div>
+              <div class="tCard__body">ŪNLEÂSHËD unit affiliation established.</div>
+            </div>
+          </div>
+
+          <div class="tItem">
+            <div class="tDot" aria-hidden="true"></div>
+            <div class="tCard glassCard">
+              <div class="tCard__title">Reached Legendary</div>
+              <div class="tCard__body">Multiplayer rank certification achieved.</div>
+            </div>
+          </div>
+
+          <div class="tItem">
+            <div class="tDot" aria-hidden="true"></div>
+            <div class="tCard glassCard">
+              <div class="tCard__title">Reached Grandmaster V</div>
+              <div class="tCard__body">Battle Royale skill recognized.</div>
+            </div>
+          </div>
+
+          <div class="tItem">
+            <div class="tDot" aria-hidden="true"></div>
+            <div class="tCard glassCard">
+              <div class="tCard__title">Obtained AK117 – Lava Remix</div>
+              <div class="tCard__body">Legendary skin integrated into loadout.</div>
+            </div>
+          </div>
+
+          <div class="tItem">
+            <div class="tDot" aria-hidden="true"></div>
+            <div class="tCard glassCard">
+              <div class="tCard__title">Reached Level 396</div>
+              <div class="tCard__body">Elite growth index maintained.</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact" aria-label="Contact section">
+      <div class="container">
+        <div class="sectionHead">
+          <div class="sectionEyebrow">CONTACT</div>
+          <h2 class="sectionTitle">SECURE MESSAGE LINE</h2>
+          <p class="sectionSub">Demo form UI only (no backend).</p>
+        </div>
+
+        <div class="twoCol">
+          <div class="glassCard">
+            <div class="glassCard__top">
+              <div class="glassCard__title">SEND A MESSAGE</div>
+              <div class="chip">Accessible Form</div>
+            </div>
+
+            <form class="form" id="contactForm">
+              <label class="formLabel" for="name">Name</label>
+              <input class="input" id="name" name="name" type="text" autocomplete="name" required />
+
+              <label class="formLabel" for="email">Email</label>
+              <input class="input" id="email" name="email" type="email" autocomplete="email" required />
+
+              <label class="formLabel" for="msg">Message</label>
+              <textarea class="input input--area" id="msg" name="msg" rows="5" required
+                        placeholder="Write your tactical note..."></textarea>
+
+              <button class="btn btn--glow" type="submit">Transmit</button>
+
+              <div class="formStatus" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <div class="glassCard glassCard--tall">
+            <div class="glassCard__top">
+              <div class="glassCard__title">OPERATOR CONTACT</div>
+              <div class="chip chip--gold">Display Only</div>
+            </div>
+
+            <div class="contactBlock">
+              <div class="contactRow">
+                <span class="contactRow__k">IGN</span>
+                <span class="contactRow__v mono">ɎøKÄÎ</span>
+              </div>
+              <div class="contactRow">
+                <span class="contactRow__k">CLAN</span>
+                <span class="contactRow__v">ŪNLEÂSHËD</span>
+              </div>
+              <div class="contactRow">
+                <span class="contactRow__k">REGION</span>
+                <span class="contactRow__v">India 🇮🇳</span>
+              </div>
+              <div class="contactRow">
+                <span class="contactRow__k">UID</span>
+                <span class="contactRow__v mono">6976705547278483457</span>
+              </div>
+              <div class="contactRow">
+                <span class="contactRow__k">STATUS</span>
+                <span class="contactRow__v"><span class="onlineDot" aria-hidden="true"></span> Available for squad play</span>
+              </div>
+            </div>
+
+            <div class="glassCard__note">
+              This is a front-end demo; wire it to your preferred form service later.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" role="contentinfo">
+      <div class="container footer__inner">
+        <div class="footer__left">
+          Fan-made profile inspired by Call of Duty®: Mobile. All game names, trademarks, and related assets belong to their respective owners. This project is for personal, non-commercial showcase purposes.
+        </div>
+        <div class="footer__right mono" id="footerDate">2026-08-02</div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Loading overlay -->
+  <div class="loader" id="loader" aria-label="Loading">
+    <div class="loader__ring" aria-hidden="true"></div>
+    <div class="loader__text">INITIALIZING HUD...</div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
